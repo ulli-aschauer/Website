@@ -1,17 +1,23 @@
 {
   "source": "https://svv.volleynet.at/Termine/39872",
-  "updatedAt": "2026-11-28T14:17:33.329Z",
-  "date": "28.11.2026",
+  "updatedAt": "2026-11-29T14:21:30.432Z",
+  "date": "06.12.2026",
   "games": [
     {
-      "time": "16:00",
-      "opponent": "PSVBG Salzburg 1",
-      "location": "Sporthalle Schwarzach, Sportplatzstraße 6, 5620 Schwarzach",
+      "time": "11:00",
+      "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 1",
+      "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
       "homeOrAway": "heim"
+    },
+    {
+      "time": "13:00",
+      "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 2",
+      "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
+      "homeOrAway": "auswärts"
     }
   ],
-  "time": "16:00",
-  "opponent": "PSVBG Salzburg 1",
-  "location": "Sporthalle Schwarzach, Sportplatzstraße 6, 5620 Schwarzach",
+  "time": "11:00",
+  "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 1",
+  "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
   "homeOrAway": "heim"
 }

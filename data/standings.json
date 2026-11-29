@@ -1,6 +1,6 @@
 {
   "source": "https://svv.volleynet.at/Tabelle/39872",
-  "updatedAt": "2026-11-28T14:17:29.376Z",
+  "updatedAt": "2026-11-29T14:21:25.790Z",
   "team": "ABW-Black Wolves",
   "rows": [
     {
@@ -17,43 +17,43 @@
       "played": 6,
       "wins": 5,
       "losses": 1,
-      "points": 11
+      "points": 14
     },
     {
       "rank": 3,
-      "team": "SG TV Oberndorf/UVC Lamprechtshausen 1",
-      "played": 2,
-      "wins": 2,
-      "losses": 0,
-      "points": 6
+      "team": "ABW-Black Wolves",
+      "played": 4,
+      "wins": 3,
+      "losses": 1,
+      "points": 9
     },
     {
       "rank": 4,
-      "team": "ABW-Black Wolves",
+      "team": "SG TV Oberndorf/UVC Lamprechtshausen 1",
       "played": 3,
-      "wins": 2,
-      "losses": 1,
-      "points": 6
+      "wins": 3,
+      "losses": 0,
+      "points": 8
     },
     {
       "rank": 5,
       "team": "VV Kampfhummeln",
-      "played": 4,
-      "wins": 1,
-      "losses": 3,
-      "points": 4
+      "played": 6,
+      "wins": 2,
+      "losses": 4,
+      "points": 8
     },
     {
       "rank": 6,
-      "team": "PSVBG Salzburg 1",
-      "played": 4,
-      "wins": 1,
-      "losses": 3,
-      "points": 3
+      "team": "Volleyball BG Tamsweg",
+      "played": 6,
+      "wins": 2,
+      "losses": 4,
+      "points": 6
     },
     {
       "rank": 7,
-      "team": "Volleyball BG Tamsweg",
+      "team": "PSVBG Salzburg 1",
       "played": 5,
       "wins": 1,
       "losses": 4,
@@ -62,17 +62,17 @@
     {
       "rank": 8,
       "team": "SG TV Oberndorf/UVC Lamprechtshausen 2",
-      "played": 3,
+      "played": 4,
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "points": 2
     },
     {
       "rank": 9,
       "team": "PSVBG Salzburg 2",
-      "played": 3,
+      "played": 4,
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "points": 1
     }
   ]
