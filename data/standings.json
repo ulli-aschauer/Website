@@ -1,6 +1,6 @@
 {
   "source": "https://svv.volleynet.at/Tabelle/39872",
-  "updatedAt": "2026-11-29T14:21:25.790Z",
+  "updatedAt": "2026-11-30T17:02:09.547Z",
   "team": "ABW-Black Wolves",
   "rows": [
     {
@@ -21,19 +21,19 @@
     },
     {
       "rank": 3,
+      "team": "SG TV Oberndorf/UVC Lamprechtshausen 1",
+      "played": 4,
+      "wins": 4,
+      "losses": 0,
+      "points": 11
+    },
+    {
+      "rank": 4,
       "team": "ABW-Black Wolves",
       "played": 4,
       "wins": 3,
       "losses": 1,
       "points": 9
-    },
-    {
-      "rank": 4,
-      "team": "SG TV Oberndorf/UVC Lamprechtshausen 1",
-      "played": 3,
-      "wins": 3,
-      "losses": 0,
-      "points": 8
     },
     {
       "rank": 5,
@@ -70,9 +70,9 @@
     {
       "rank": 9,
       "team": "PSVBG Salzburg 2",
-      "played": 4,
+      "played": 5,
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "points": 1
     }
   ]
