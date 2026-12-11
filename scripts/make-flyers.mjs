@@ -18,7 +18,7 @@ const POSTS_DIR = 'assets/posts';
 const MONATE = ['', 'JANUAR', 'FEBRUAR', 'MÄRZ', 'APRIL', 'MAI', 'JUNI', 'JULI', 'AUGUST', 'SEPTEMBER', 'OKTOBER', 'NOVEMBER', 'DEZEMBER'];
 
 const readJson = async (path, fallback) => readFile(path, 'utf8').then(JSON.parse).catch(() => fallback);
-const show = (name) => (name === OWN ? 'Black Wolves' : name);
+const show = (name) => (name === OWN ? 'ASVÖ Black Wolves' : name); // Name laut Dachverband
 
 function isoWeek(date) {
   const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
@@ -89,8 +89,9 @@ lines.push('');
 lines.push('#blackwolves #salzburg');
 const caption = lines.join('\n');
 
-// Nur neu erzeugen, wenn sich Inhalt oder Foto geaendert haben.
-const hash = createHash('sha256').update(JSON.stringify({ payload, caption, feed: photos.feed.length, story: photos.story.length })).digest('hex');
+// Nur neu erzeugen, wenn sich Inhalt, Foto oder die Vorlage geaendert haben.
+const template = await readFile(new URL('./flyer-html.cjs', import.meta.url), 'utf8');
+const hash = createHash('sha256').update(JSON.stringify({ template, payload, caption, feed: photos.feed.length, story: photos.story.length })).digest('hex');
 const meta = await readJson(`${OUT_DIR}/${id}.json`, null);
 const existing = await readdir(OUT_DIR);
 if (meta?.hash === hash && existing.includes(`${id}-feed.jpg`) && existing.includes(`${id}-story.jpg`)) {

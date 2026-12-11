@@ -56,51 +56,52 @@ function buildHTML(data) {
   return `<!DOCTYPE html>
 <html><head><meta charset="UTF-8"><style>
 * { margin:0; padding:0; box-sizing:border-box; }
-body { width:1080px; height:1350px; background:#111111; font-family:'Arial Black',Arial,sans-serif; color:#fff; overflow:hidden; }
+body { width:1080px; height:1350px; background:#111111; font-family:Arial,'Liberation Sans',sans-serif; color:#fff; overflow:hidden; }
 .top-bar { width:100%; height:10px; background:#CC2200; }
-.header { text-align:center; padding:16px 0 4px; }
-.spieltag-label { font-size:15px; letter-spacing:8px; color:#CC2200; font-weight:900; }
-.bw-logo { width:150px; height:150px; object-fit:contain; margin:8px auto; display:block; }
-.club-name { font-size:26px; letter-spacing:5px; color:#fff; font-weight:900; }
-.club-sub { font-size:12px; letter-spacing:10px; color:#CC2200; margin-top:2px; }
-.divider { width:100%; height:1px; background:#333; margin:8px 0; }
-.red-bar { width:140px; height:6px; background:#CC2200; border-radius:3px; margin:-4px auto 0; }
+.header { text-align:center; padding:14px 0 4px; }
+.spieltag-label { font-size:26px; letter-spacing:10px; color:#E62A08; font-weight:900; }
+.bw-logo { width:132px; height:132px; object-fit:contain; margin:8px auto; display:block; }
+.club-name { font-size:42px; letter-spacing:6px; color:#fff; font-weight:900; }
+.club-sub { font-size:20px; letter-spacing:12px; color:#E62A08; margin-top:2px; font-weight:700; }
+.divider { width:100%; height:1px; background:#444; margin:8px 0; }
+.red-bar { width:160px; height:6px; background:#CC2200; border-radius:3px; margin:-4px auto 0; }
 .meta { text-align:center; padding:6px 0; }
-.date { font-size:16px; color:#CC2200; letter-spacing:3px; font-weight:700; }
-.location { font-size:12px; color:#888; margin-top:3px; }
-.spiele { padding:0 40px; }
-.spiel { display:flex; align-items:center; background:#1a1a1a; border-radius:12px; margin:7px 0; padding:10px 16px; border-left:5px solid #555; height:108px; }
+.date { font-size:40px; color:#F0320F; letter-spacing:3px; font-weight:900; }
+.location { font-size:24px; color:#e0e0e0; margin-top:6px; padding:0 30px; }
+.spiele { padding:0 36px; }
+.spiel { display:flex; align-items:center; background:#1c1c1c; border-radius:14px; margin:8px 0; padding:8px 18px; border-left:7px solid #555; height:166px; }
 .spiel.highlight { border-left-color:#CC2200; }
-.zeit { font-size:12px; color:#888; font-weight:700; letter-spacing:2px; width:75px; flex-shrink:0; }
-.spiel.highlight .zeit { color:#CC2200; }
-.team { display:flex; flex-direction:column; align-items:center; width:190px; }
-.team img { width:58px; height:58px; object-fit:contain; }
-.team-name { font-size:10px; color:#888; margin-top:3px; letter-spacing:1px; text-align:center; }
-.team-platz { font-size:10px; color:#CC2200; margin-top:2px; font-weight:700; }
-.vs { font-size:20px; color:#333; font-weight:900; flex:1; text-align:center; }
-.bottom { text-align:center; margin-top:8px; padding:0 40px; }
-.eintritt { display:inline-block; background:#CC2200; color:#fff; font-size:13px; font-weight:900; letter-spacing:3px; padding:9px 36px; border-radius:25px; }
-.verpflegung { font-size:12px; color:#888; margin-top:8px; letter-spacing:1px; }
-.tabelle-section { padding:10px 40px 0; }
-.tabelle-titel { font-size:11px; letter-spacing:5px; color:#666; text-align:center; margin-bottom:6px; }
+.zeit { font-size:30px; color:#bbb; font-weight:900; width:128px; line-height:1.15; flex-shrink:0; }
+.spiel.highlight .zeit { color:#F0320F; }
+.team { display:flex; flex-direction:column; align-items:center; text-align:center; width:380px; flex-shrink:0; }
+.team img { width:70px; height:70px; object-fit:contain; }
+.team-name { font-size:29px; line-height:1.1; color:#fff; margin-top:4px; font-weight:700; text-align:center; }
+.team-name.long { font-size:23px; }
+.team-platz { font-size:22px; color:#F0320F; margin-top:2px; font-weight:700; }
+.vs { font-size:30px; color:#666; font-weight:900; flex:1; text-align:center; }
+.bottom { text-align:center; margin-top:10px; padding:0 40px; }
+.eintritt { display:inline-block; background:#CC2200; color:#fff; font-size:25px; font-weight:900; letter-spacing:3px; padding:10px 44px; border-radius:30px; }
+.verpflegung { font-size:22px; color:#ddd; margin-top:8px; }
+.tabelle-section { padding:6px 36px 0; }
+.tabelle-titel { font-size:21px; letter-spacing:5px; color:#bbb; font-weight:700; text-align:center; margin-bottom:6px; }
 .tabelle-table { width:100%; border-collapse:collapse; }
-.tabelle-table tr { border-bottom:1px solid #222; }
-.tabelle-table tr.highlight-row { background:#2a0a0a; border-left:3px solid #CC2200; }
-.tabelle-table td { padding:7px 10px; font-size:13px; font-family:Arial,sans-serif; }
-.platz-col { width:40px; color:#555; font-weight:700; text-align:center; }
-.highlight-row .platz-col { color:#CC2200; }
-.name-col { color:#cccccc; }
+.tabelle-table tr { border-bottom:1px solid #333; }
+.tabelle-table tr.highlight-row { background:#3a0d0d; border-left:5px solid #CC2200; }
+.tabelle-table td { padding:5px 12px; font-size:25px; line-height:30px; }
+.platz-col { width:60px; color:#aaa; font-weight:700; text-align:center; }
+.highlight-row .platz-col { color:#F0320F; }
+.name-col { color:#eeeeee; }
 .highlight-row .name-col { color:#ffffff; font-weight:700; }
-.punkte-col { text-align:right; color:#555; font-size:12px; }
-.highlight-row .punkte-col { color:#CC2200; }
-.footer { font-size:10px; color:#444; letter-spacing:3px; margin-top:10px; text-align:center; padding-bottom:18px; }
+.punkte-col { text-align:right; color:#bbb; white-space:nowrap; }
+.highlight-row .punkte-col { color:#F0320F; font-weight:700; }
+.footer { font-size:17px; color:#888; letter-spacing:3px; margin-top:8px; text-align:center; }
 .bottom-bar { width:100%; height:10px; background:#CC2200; position:absolute; bottom:0; }
 </style></head><body${bodyStyle}>
 <div class="top-bar"></div>
 <div class="header">
   <div class="spieltag-label">SPIELTAG</div>
   <img class="bw-logo" src="${getLogo('black wolves')}" />
-  <div class="club-name">BLACK WOLVES</div>
+  <div class="club-name">ASVÖ BLACK WOLVES</div>
   <div class="club-sub">VOLLEYBALL</div>
 </div>
 <div class="divider"></div>
@@ -116,13 +117,13 @@ body { width:1080px; height:1350px; background:#111111; font-family:'Arial Black
     <div class="zeit">${s.zeit} UHR</div>
     <div class="team">
       <img src="${getLogo(s.teamA)}" />
-      <div class="team-name">${(s.teamA || '').toUpperCase()}</div>
+      <div class="team-name${(s.teamA || '').length > 30 ? ' long' : ''}">${(s.teamA || '').toUpperCase()}</div>
       <div class="team-platz">${s.platzA ? 'Platz ' + s.platzA : ''}</div>
     </div>
     <div class="vs">VS</div>
     <div class="team">
       <img src="${getLogo(s.teamB)}" />
-      <div class="team-name">${(s.teamB || '').toUpperCase()}</div>
+      <div class="team-name${(s.teamB || '').length > 30 ? ' long' : ''}">${(s.teamB || '').toUpperCase()}</div>
       <div class="team-platz">${s.platzB ? 'Platz ' + s.platzB : ''}</div>
     </div>
   </div>`).join('')}
@@ -138,7 +139,7 @@ body { width:1080px; height:1350px; background:#111111; font-family:'Arial Black
     ${tabelleHTML}
   </table>
 </div>
-<div class="footer">BLACK WOLVES VOLLEYBALL · SALZBURG</div>
+<div class="footer">ASVÖ BLACK WOLVES VOLLEYBALL · SALZBURG</div>
 <div class="bottom-bar"></div>
 </body></html>`;
 }
