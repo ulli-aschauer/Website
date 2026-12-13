@@ -1,23 +1,23 @@
 {
   "source": "https://svv.volleynet.at/Termine/39872",
-  "updatedAt": "2026-12-06T14:29:16.365Z",
-  "date": "13.12.2026",
+  "updatedAt": "2026-12-13T20:00:04.318Z",
+  "date": "23.01.2027",
   "games": [
     {
-      "time": "11:00",
-      "opponent": "ATV Schladming",
-      "location": "SMS Oberndorf, Joseph-Mohr-Straße 8, 5110 Oberndorf bei Salzburg",
-      "homeOrAway": "auswärts"
+      "time": "13:00",
+      "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 1",
+      "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
+      "homeOrAway": "heim"
     },
     {
       "time": "15:00",
-      "opponent": "PSVBG Salzburg 2",
-      "location": "SMS Oberndorf, Joseph-Mohr-Straße 8, 5110 Oberndorf bei Salzburg",
-      "homeOrAway": "heim"
+      "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 2",
+      "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
+      "homeOrAway": "auswärts"
     }
   ],
-  "time": "11:00",
-  "opponent": "ATV Schladming",
-  "location": "SMS Oberndorf, Joseph-Mohr-Straße 8, 5110 Oberndorf bei Salzburg",
-  "homeOrAway": "auswärts"
+  "time": "13:00",
+  "opponent": "SG TV Oberndorf/UVC Lamprechtshausen 1",
+  "location": "Stadthalle Oberndorf, Joseph-Mohr-Straße 4a, 5110 Oberndorf bei Salzburg",
+  "homeOrAway": "heim"
 }

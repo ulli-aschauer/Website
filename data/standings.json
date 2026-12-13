@@ -1,78 +1,78 @@
 {
   "source": "https://svv.volleynet.at/Tabelle/39872",
-  "updatedAt": "2026-12-07T17:09:57.913Z",
+  "updatedAt": "2026-12-13T19:59:58.714Z",
   "team": "ABW-Black Wolves",
   "rows": [
     {
       "rank": 1,
       "team": "SG TV Oberndorf/UVC Lamprechtshausen 1",
-      "played": 6,
-      "wins": 6,
+      "played": 8,
+      "wins": 8,
       "losses": 0,
-      "points": 17
+      "points": 23
     },
     {
       "rank": 2,
       "team": "ATV Schladming",
-      "played": 6,
-      "wins": 5,
+      "played": 8,
+      "wins": 7,
       "losses": 1,
-      "points": 15
+      "points": 21
     },
     {
       "rank": 3,
       "team": "SV narrischguat Schwarzach",
-      "played": 6,
-      "wins": 5,
-      "losses": 1,
-      "points": 14
+      "played": 8,
+      "wins": 6,
+      "losses": 2,
+      "points": 17
     },
     {
       "rank": 4,
       "team": "ABW-Black Wolves",
-      "played": 6,
-      "wins": 4,
-      "losses": 2,
-      "points": 12
+      "played": 8,
+      "wins": 5,
+      "losses": 3,
+      "points": 15
     },
     {
       "rank": 5,
       "team": "VV Kampfhummeln",
-      "played": 6,
-      "wins": 2,
-      "losses": 4,
-      "points": 8
+      "played": 8,
+      "wins": 3,
+      "losses": 5,
+      "points": 11
     },
     {
       "rank": 6,
-      "team": "Volleyball BG Tamsweg",
-      "played": 6,
-      "wins": 2,
+      "team": "PSVBG Salzburg 1",
+      "played": 7,
+      "wins": 3,
       "losses": 4,
-      "points": 6
+      "points": 9
     },
     {
       "rank": 7,
-      "team": "PSVBG Salzburg 1",
-      "played": 5,
-      "wins": 1,
-      "losses": 4,
-      "points": 3
+      "team": "Volleyball BG Tamsweg",
+      "played": 8,
+      "wins": 2,
+      "losses": 6,
+      "points": 6
     },
     {
       "rank": 8,
       "team": "SG TV Oberndorf/UVC Lamprechtshausen 2",
-      "played": 6,
+      "played": 8,
       "wins": 1,
-      "losses": 5,
+      "losses": 7,
       "points": 2
     },
     {
       "rank": 9,
       "team": "PSVBG Salzburg 2",
-      "played": 5,
+      "played": 7,
       "wins": 0,
-      "losses": 5,
+      "losses": 7,
       "points": 1
     }
   ]
