@@ -1,6 +1,6 @@
 {
   "source": "https://svv.volleynet.at/Tabelle/39872",
-  "updatedAt": "2026-12-13T19:59:58.714Z",
+  "updatedAt": "2026-12-14T22:51:22.264Z",
   "team": "ABW-Black Wolves",
   "rows": [
     {
@@ -37,19 +37,19 @@
     },
     {
       "rank": 5,
+      "team": "PSVBG Salzburg 1",
+      "played": 8,
+      "wins": 4,
+      "losses": 4,
+      "points": 12
+    },
+    {
+      "rank": 6,
       "team": "VV Kampfhummeln",
       "played": 8,
       "wins": 3,
       "losses": 5,
       "points": 11
-    },
-    {
-      "rank": 6,
-      "team": "PSVBG Salzburg 1",
-      "played": 7,
-      "wins": 3,
-      "losses": 4,
-      "points": 9
     },
     {
       "rank": 7,
@@ -70,9 +70,9 @@
     {
       "rank": 9,
       "team": "PSVBG Salzburg 2",
-      "played": 7,
+      "played": 8,
       "wins": 0,
-      "losses": 7,
+      "losses": 8,
       "points": 1
     }
   ]
